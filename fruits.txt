@@ -3,5 +3,10 @@ Pear
 Apple
 Raspberry
 Melon
+
 Strawberries
 Blackberries
+
+Banana
+Peaches
+
