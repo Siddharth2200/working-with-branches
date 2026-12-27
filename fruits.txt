@@ -3,5 +3,5 @@ Apple
 Raspberry
 Melon
 Grapes
-Strawberry
-Blackberry
+Banana
+Peaches
